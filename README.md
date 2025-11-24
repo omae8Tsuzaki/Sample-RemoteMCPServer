@@ -1,0 +1,2 @@
+# Sample-RemoteMCPServer
+リモートで通信を行うMCPサーバーの検証用リポジトリ
